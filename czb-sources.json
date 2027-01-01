@@ -1,0 +1,259 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T15:56:25.025Z",
+  "aShares": {
+    "sourceA": {
+      "name": "腾讯财经 qt.gtimg.cn",
+      "data": {
+        "sh000001": {
+          "name": "上证指数",
+          "price": 3610.97,
+          "prevClose": 3583.57,
+          "change": 0.76
+        },
+        "sz399001": {
+          "name": "深证成指",
+          "price": 10497.77,
+          "prevClose": 10324.18,
+          "change": 1.68
+        },
+        "sz399006": {
+          "name": "创业板指",
+          "price": 2227.2,
+          "prevClose": 2195.34,
+          "change": 1.45
+        },
+        "sh000688": {
+          "name": "科创50",
+          "price": 1238.45,
+          "prevClose": 1217.91,
+          "change": 1.69
+        },
+        "sh600362": {
+          "name": "江西铜业",
+          "price": 31.28,
+          "prevClose": 28.55,
+          "change": 9.56
+        },
+        "sz000636": {
+          "name": "风华高科",
+          "price": 26.6,
+          "prevClose": 26.09,
+          "change": 1.95
+        },
+        "sh603657": {
+          "name": "春光科技",
+          "price": 21.18,
+          "prevClose": 20.9,
+          "change": 1.34
+        },
+        "sh600879": {
+          "name": "航天电子",
+          "price": 11.33,
+          "prevClose": 10.91,
+          "change": 3.85
+        },
+        "sh600900": {
+          "name": "长江电力",
+          "price": 31.17,
+          "prevClose": 31.39,
+          "change": -0.7
+        },
+        "sz002249": {
+          "name": "大洋电机",
+          "price": 6.26,
+          "prevClose": 6.12,
+          "change": 2.29
+        },
+        "sz002338": {
+          "name": "奥普光电",
+          "price": 48.85,
+          "prevClose": 44.41,
+          "change": 10
+        },
+        "sh603027": {
+          "name": "千禾味业",
+          "price": 7.06,
+          "prevClose": 7.1,
+          "change": -0.56
+        },
+        "sh605056": {
+          "name": "咸亨国际",
+          "price": 11.06,
+          "prevClose": 10.56,
+          "change": 4.73
+        },
+        "sz301230": {
+          "name": "泓博医药",
+          "price": 27.1,
+          "prevClose": 25.9,
+          "change": 4.63
+        }
+      }
+    },
+    "sourceB": {
+      "name": "新浪财经 hq.sinajs.cn",
+      "data": {
+        "sh000001": {
+          "name": "上证指数",
+          "price": 3610.9718,
+          "prevClose": 3583.5685,
+          "change": 0.76
+        },
+        "sz399001": {
+          "name": "深证成指",
+          "price": 10497.769,
+          "prevClose": 10324.182,
+          "change": 1.68
+        },
+        "sz399006": {
+          "name": "创业板指",
+          "price": 2227.2,
+          "prevClose": 2195.336,
+          "change": 1.45
+        },
+        "sh000688": {
+          "name": "科创50",
+          "price": 1238.446,
+          "prevClose": 1217.9117,
+          "change": 1.69
+        },
+        "sh600362": {
+          "name": "江西铜业",
+          "price": 31.28,
+          "prevClose": 28.55,
+          "change": 9.56
+        },
+        "sz000636": {
+          "name": "风华高科",
+          "price": 26.6,
+          "prevClose": 26.09,
+          "change": 1.95
+        },
+        "sh603657": {
+          "name": "春光科技",
+          "price": 21.18,
+          "prevClose": 20.9,
+          "change": 1.34
+        },
+        "sh600879": {
+          "name": "航天电子",
+          "price": 11.33,
+          "prevClose": 10.91,
+          "change": 3.85
+        },
+        "sh600900": {
+          "name": "长江电力",
+          "price": 31.17,
+          "prevClose": 31.39,
+          "change": -0.7
+        },
+        "sz002249": {
+          "name": "大洋电机",
+          "price": 6.26,
+          "prevClose": 6.12,
+          "change": 2.29
+        },
+        "sz002338": {
+          "name": "奥普光电",
+          "price": 48.85,
+          "prevClose": 44.41,
+          "change": 10
+        },
+        "sh603027": {
+          "name": "千禾味业",
+          "price": 7.06,
+          "prevClose": 7.1,
+          "change": -0.56
+        },
+        "sh605056": {
+          "name": "咸亨国际",
+          "price": 11.06,
+          "prevClose": 10.56,
+          "change": 4.73
+        },
+        "sz301230": {
+          "name": "泓博医药",
+          "price": 27.1,
+          "prevClose": 25.9,
+          "change": 4.63
+        }
+      }
+    },
+    "names": {
+      "sh000001": "沪指",
+      "sz399001": "深成指",
+      "sz399006": "创业板指",
+      "sh000688": "科创50",
+      "sh600362": "江西铜业",
+      "sz000636": "风华高科",
+      "sh603657": "春光科技",
+      "sh600879": "航天电子",
+      "sh600900": "长江电力",
+      "sz002249": "大洋电机",
+      "sz002338": "奥普光电",
+      "sh603027": "千禾味业",
+      "sh605056": "咸亨国际",
+      "sz301230": "泓博医药"
+    }
+  },
+  "global": {
+    "source": "腾讯全球 + Yahoo 大宗",
+    "data": {
+      "美股道琼斯": {
+        "price": 49520.78,
+        "prevClose": 49962.51,
+        "change": -0.88
+      },
+      "美股纳斯达克": {
+        "price": 24493.17,
+        "prevClose": 24729.82,
+        "change": -0.96
+      },
+      "港股恒生": {
+        "price": 22773.48,
+        "prevClose": 22723.81,
+        "change": 0.22
+      },
+      "港股恒生科技": {
+        "price": 3528.55,
+        "prevClose": 3525.4,
+        "change": 0.09
+      },
+      "美股标普500": {
+        "name": "标普500",
+        "price": 7265.61,
+        "change": -0.9
+      },
+      "日经225": {
+        "name": "日经225",
+        "price": 61060.46,
+        "change": 0.5
+      },
+      "韩国KOSPI": {
+        "name": "韩国KOSPI",
+        "price": 5177.8,
+        "change": -1.16
+      },
+      "黄金COMEX": {
+        "price": 3588.9,
+        "prevClose": 3603.1,
+        "change": -0.39
+      },
+      "铜COMEX": {
+        "price": 6.026,
+        "prevClose": 5.395,
+        "change": 11.7
+      },
+      "原油WTI": {
+        "price": 80.64,
+        "prevClose": 79.89,
+        "change": 0.94
+      }
+    }
+  },
+  "crossValidation": {
+    "verified": true,
+    "issues": []
+  }
+}
